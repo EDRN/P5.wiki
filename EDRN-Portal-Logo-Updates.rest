@@ -1,0 +1,23 @@
+This document describes how to update the logo on the Plone 5 version of the EDRN_ portal. Please note this document applies only to the Plone 5 version.
+
+To Update the Logo
+------------------
+
+1. Visit https://edrn.nci.nih.gov/login and log in using an account with Site Manager (or better) access.
+2. Once logged in, click your name in the Plone control strip (lower left corner of the browser) to open the menu.
+3. On the menu, select "Site Setup".
+4. From the control panel that appears, select "Site".
+5. Under "Site Logo", check the radio button "Replace with new image".
+6. Use your browser to choose a new file to upload in its place. See image recommendations below.
+7. At the bottom, click "Save".
+
+That's it. The new logo will be immediately available.
+
+
+Image Recommendations
+---------------------
+
+The National Institutes of Health stipulates the look, feel, theme, disposition, demeanor, coloration, tone, and emotional content of the EDRN logo. Do not attempt to create your own. Ask EDRN representatives for an appropriate logo. If you are given a scaled vector image, produce a PNG bitmap with a transparent background about 56 pixels (at 72 PPI) high. Otherwise, ask for a PNG bitmap with a transparent background about 56 pixels (at 72 PPI) high.
+
+.. References:
+.. _EDRN: https://edrn.nci.nih.gov/
