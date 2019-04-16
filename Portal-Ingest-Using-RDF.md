@@ -4,7 +4,7 @@ This document describes how the RDF ingest works and how to extend and maintain 
 
 ## Theory of Operation
 
-Both portals are based on the Plone content management system (CMS). Like other CMS's, Plone lets you define custom content types. These content types let you describe the morphology of objects you want to search, edit, render, etc., within the portal. Such content types might include
+The portal is based on the Plone content management system (CMS). Like other CMS's, Plone lets you define custom content types. These content types let you describe the morphology of objects you want to search, edit, render, etc., within the portal. Such content types might include
 
 *   Publication (with a title, abstract, author list, journal, year of publication)
 *   Site (with a name, mailing address, principal investigator)
@@ -12,7 +12,7 @@ Both portals are based on the Plone content management system (CMS). Like other 
 *   Biomarker (with a name, aliases, indicated diseases, affected organ, related publications, and so forth)
 *   Etc.
 
-However, due to a systemic aversion within the Informatics Center against letting Plone's own validation, edit forms, and database from automatically letting us curate the above information, we have chosen to write our own applications to do so, and then publish that information in RDF for display within each portal.
+However, due to an aversion within the Informatics Center to letting Plone's own validation, edit forms, and database from automatically letting us curate the above information, we have chosen to write our own applications to do so, and then publish that information in RDF for display within each portal.
 
 The RDF ingest mechanism attempts to be minimize the amount of code needed within each CMS by enabling you to write the content type and then tag its fields with RDF predicates that tell what parts of RDF describe what fields in each content type. In addition, to help prevent two more more ingests from happening at the same time, the ingest framework writes a timestamp into the Plone Registry telling when the last ingest was started. If this value is nil, then no ingest is deemed to be currently running.
 
