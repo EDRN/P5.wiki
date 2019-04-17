@@ -48,7 +48,7 @@ However, the EDRN portal also has the following script and customizations in the
 
 Some of these were recently implemented for rapid response to Section 508.
 
-And on top of that, there is the issue of content-type frameworks and LDAP implementations.
+And on top of that, there is the issue of [content-type frameworks and LDAP implementations](https://github.com/EDRN/P5/wiki/Report-on-Plone-Upgrades-for-EDRN).
 
 ## The Upgrade
 
