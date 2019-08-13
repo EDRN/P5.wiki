@@ -92,7 +92,7 @@ This subsection tracks progress on on the Quick Links (left side) portlet.
 +--------------------------------------------------------------------+-----+-----+
 | Bookshelf link                                                     |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Remove informatics standards link                                  |     |     |
+| Remove informatics standards link                                  |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 
 
@@ -131,7 +131,7 @@ content.
 +--------------------------------------------------------------------+-----+-----+
 | Informatics YouTube videos                                         |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Move "very large file" videos to YouTube                           |     |     |
+| Move "very large file" videos to YouTube (post P5)                 |  !  |     | 
 +--------------------------------------------------------------------+-----+-----+
 | Public, Patients, Advocates                                        |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
@@ -167,7 +167,7 @@ Biomarkers
 +--------------------------------------------------------------------+-----+-----+
 | Tabuluar listing (biomarker, type, organs)                         |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Show type "panel" on list                                          |     |     |
+| Show type "panel" on list                                          |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 | Pagination                                                         |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
@@ -193,7 +193,7 @@ Biomarkers
 +--------------------------------------------------------------------+-----+-----+
 | Smaller yet wider attributes box                                   |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Going "back" makes tabs appear as links, not tabs                  |     |     |
+| Going "back" makes tabs appear as links, not tabs (can't repro)    |  ?  |     |
 +--------------------------------------------------------------------+-----+-----+
 
 
@@ -273,7 +273,7 @@ Science Data
 +--------------------------------------------------------------------+-----+-----+
 | Linking directly to eCAS                                           |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Transition to LabCAS                                               |     |     |
+| Transition to LabCAS (postponed)                                   |     |     |
 +--------------------------------------------------------------------+-----+-----+
 
 
@@ -313,10 +313,12 @@ Publications
 +--------------------------------------------------------------------+-----+-----+
 | Publication volume appearance                                      |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Rabies publication from 1975?                                      |     |     |
+| Rabies publication from 1975? (bad DMCC data²)                     |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 
 ¹From email feedback: publications section: When you click on the publication id you don’t go anywhere. Would be great if this can take you to pubmed for that id ☺.
+
+²The DMCC says eSIS publication 794 is titled "Nuclear matrix protein alterations associated with colon cancer metastasis to the liver" and is from 2002, but we ignore all DMCC data except for the PubMedID, which for that publication is 1237467. When we pull data from PubMed, 1237467 is indeed "[Rabies vaccination with regards to its epidemiology (author's transl)]", 1975. Upstream data should be fixed rather than making a special check in the portal.
 
 
 Sites
@@ -415,7 +417,7 @@ Miscellaneous
 +--------------------------------------------------------------------+-----+-----+
 | Global nav order: Home Biomarkers Protocols Data Pubs Resources    |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Sort on in faceted listings: remove or improve                     |     |     |
+| Sort on in faceted listings: remove or improve (removed for now)   |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 | *Search*                                                                       |
 +--------------------------------------------------------------------+-----+-----+
