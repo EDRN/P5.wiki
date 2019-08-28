@@ -127,15 +127,13 @@ content.
 +--------------------------------------------------------------------+-----+-----+
 | Resources                                                          |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| DABS link incorrect?                                               |     |     |
+| DABS link incorrect - probably                                     |  O¹ |     |
 +--------------------------------------------------------------------+-----+-----+
-| Video links incorrect?                                             |     |     |
+| Video links incorrect - should move to YouTube                     |  O¹ |     |
 +--------------------------------------------------------------------+-----+-----+
 | Informatics                                                        |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 | Informatics YouTube videos                                         |  O  |     |
-+--------------------------------------------------------------------+-----+-----+
-| Move "very large file" videos to YouTube (post P5)                 |  !  |     | 
 +--------------------------------------------------------------------+-----+-----+
 | Public, Patients, Advocates                                        |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
@@ -146,11 +144,17 @@ content.
 | Collaborative Opportunities                                        |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 
+¹This mimics the current operational behavior and is not dependent on
+software. Because we're using a *content management system*, We can alter the
+content any time after the P5 release.
+
 
 RDF Data
 ========
 
-This section tracks completion of data that (usually) comes from the DMCC in the form of a SOAP API translated into RDF (although not always) and then ingested into the portal.
+This section tracks completion of data that (usually) comes from the DMCC in
+the form of a SOAP API translated into RDF (although not always) and then
+ingested into the portal.
 
 
 Biomarkers
@@ -183,9 +187,9 @@ Biomarkers
 +--------------------------------------------------------------------+-----+-----+
 | Biomarker basics tab                                               |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| "3" in attribute boxes                                             |     |     |
+| "3" in attribute boxes                                             |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Short name always blank                                            |     |     |
+| Short name always blank                                            |  O² |     |
 +--------------------------------------------------------------------+-----+-----+
 | Biomarker basics formatting                                        |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
@@ -206,6 +210,8 @@ Biomarkers
 | Going "back" makes tabs appear as links, not tabs (can't repro)    |  ?  |     |
 +--------------------------------------------------------------------+-----+-----+
 
+²The BMDB's MySQL database has a table called ``biomarkers`` with a column ``shortName`` which is blank for all 940 rows. Once this is populated and new RDF is generated from it, then short names should start appearing.
+
 
 Protocols
 ---------
@@ -221,7 +227,7 @@ Protocols
 +--------------------------------------------------------------------+-----+-----+
 | Pagination                                                         |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| u' and ' appearing                                                 |     |     |
+| u' and ' appearing                                                 |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 | Protocol title                                                     |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
@@ -273,7 +279,7 @@ Science Data
 +--------------------------------------------------------------------+-----+-----+
 | Statistical graphics                                               |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Graph missing labels                                               |     |     |
+| Graph missing labels (works for SK)                                |  ?  |     |
 +--------------------------------------------------------------------+-----+-----+
 | Facet search                                                       |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
@@ -287,7 +293,7 @@ Science Data
 +--------------------------------------------------------------------+-----+-----+
 | Linking directly to eCAS                                           |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Transition to LabCAS (postponed)                                   |     |     |
+| Transition to LabCAS (awaiting review)                             |     |     |
 +--------------------------------------------------------------------+-----+-----+
 
 
@@ -301,7 +307,7 @@ Publications
 +--------------------------------------------------------------------+-----+-----+
 | Show publications                                                  |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Click on publication ID don't go anywhere; nice to go to pubmed¹   |  O  |     |
+| Click on publication ID don't go anywhere; nice to go to pubmed³   |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 | Statistical graphics                                               |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
@@ -327,12 +333,12 @@ Publications
 +--------------------------------------------------------------------+-----+-----+
 | Publication volume appearance                                      |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Rabies publication from 1975? (bad DMCC data²)                     |  O  |     |
+| Rabies publication from 1975? (bad DMCC data⁴)                     |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 
-¹From email feedback: publications section: When you click on the publication id you don’t go anywhere. Would be great if this can take you to pubmed for that id ☺.
+³From email feedback: publications section: When you click on the publication id you don’t go anywhere. Would be great if this can take you to pubmed for that id ☺.
 
-²The DMCC says eSIS publication 794 is titled "Nuclear matrix protein alterations associated with colon cancer metastasis to the liver" and is from 2002, but we ignore all DMCC data except for the PubMedID, which for that publication is 1237467. When we pull data from PubMed, 1237467 is indeed "[Rabies vaccination with regards to its epidemiology (author's transl)]", 1975. Upstream data should be fixed rather than making a special check in the portal.
+⁴The DMCC says eSIS publication 794 is titled "Nuclear matrix protein alterations associated with colon cancer metastasis to the liver" and is from 2002, but we ignore all DMCC data except for the PubMedID, which for that publication is 1237467. When we pull data from PubMed, 1237467 is indeed "[Rabies vaccination with regards to its epidemiology (author's transl)]", 1975. Upstream data should be fixed rather than making a special check in the portal. P4 was rife with special cases for handling bad upstream data; let's make P5 clean and fix the gosh-darned upstream data!
 
 
 Sites
