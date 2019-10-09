@@ -143,6 +143,8 @@ content.
 +--------------------------------------------------------------------+-----+-----+
 | Collaborative Opportunities                                        |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
+| 404s on Inforamtics page¹                                          |     |     |
++--------------------------------------------------------------------+-----+-----+
 
 ¹This mimics the current operational behavior and is not dependent on
 software. Because we're using a *content management system*, We can alter the
