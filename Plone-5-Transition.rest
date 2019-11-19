@@ -7,7 +7,7 @@ In the tables below, a check mark indicates completion.  The columns are as foll
 
 The latest portal software is available at:
 
-    https://edrn-dev.jpl.nasa.gov/portal/5/dev/
+    https://edrn-new.jpl.nasa.gov/portal/
 
 
 Theme and Window Dressing
