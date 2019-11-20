@@ -215,6 +215,10 @@ Biomarkers
 +--------------------------------------------------------------------+-----+-----+
 | Going "back" makes tabs appear as links, not tabs (can't repro)    |  ?  |     |
 +--------------------------------------------------------------------+-----+-----+
+| HGNC links on Resources tab of a biomarker aren't working          |     |     |
++--------------------------------------------------------------------+-----+-----+
+| Gene,UniProt,GeneCards, etc. links on Resources intermediary pages |     |     |
++--------------------------------------------------------------------+-----+-----+
 
 ²The BMDB's MySQL database has a table called ``biomarkers`` with a column ``shortName`` which is blank for all 940 rows. Once this is populated and new RDF is generated from it, then short names should start appearing.
 
