@@ -470,6 +470,71 @@ Miscellaneous
 +--------------------------------------------------------------------+-----+-----+
 | Sorting on search results                                          |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
+| Heather's search results‡                                          |     |     |
++--------------------------------------------------------------------+-----+-----+
+| Heather's feedback 2019-11-20                                      |     |     |
++--------------------------------------------------------------------+-----+-----+
+
+‡doesn't return same results as portal at NCI. If I search for "Marks" I see only 2 of his protocols on P5 site. I see 5 on NCI site. If I search for a specific protocol id "447" - I get no results returned on P5. I see a protocol on NCI site. I also get discrepancies when searching "Heine".
+
+For "Heather's feedback 2019-11-20" above, these refer to the following::
+
+    Informatics Portlet - https://edrn-new.jpl.nasa.gov/portal/informatics :
+        - Tools section:
+             - Biomarker Database Link- we should remove this or link to biomarkers tab on Portal (this is also a link under Data - so maybe we should just delete this).
+            - EDRN Specimen Exchange - we should remove this.
+             - REDCap - we should remove this.
+             - Statistics - do we want to link to COMPASS at Fred Hutch? - https://www.fredhutch.org/en/research/divisions/public-health-sciences-division/research/biostatistics/comprehensive-center-for-advancement-scientific-strategies-compass.html
+        - Data section:
+                 - Specimens - remove link
+             - Science Data - link is broken - fix link (change to just data)*
+        - Standards section:
+                - EDRN Standards - remove link and figure out what to do in next version
+        - Publications section:
+                 - these two links are broken:*
+            Crichton DJ, Kincaid H, Kelly SC, Srivastava S, Hughes JS, Johnsey D. Creating a National Virtual Knowledge Environment for Proteomics and Information Management. Informatics in Proteomics, Srivastava S (ed.) 2005.
+            Mattmann CA, Crichton DJ, Hart AF, Goodale C, Hughes JS, Kelly SC, Cinquini L, Painter TH, Lazio J, Waliser D, Medvidovic N, Kim J, Lean P. Architecting Data-Intensive Software Systems. Handbook of Data Intensive Computing, Furht B, Escalante A (eds.) 2011.
+            - Leadership section:*
+            - The JPL hyperlink goes to eCAS, should go to JPL site (https://edrn-new.jpl.nasa.gov/portal/sites/128-nasa-jet-propulsion-laboratory ). We should also add a link to the Fred Hutch - to go to their site (https://edrn-new.jpl.nasa.gov/portal/sites/5-fred-hutchinson-cancer-research-center )
+
+    Groups and Committees:
+        - Breast/GYN - https://edrn-new.jpl.nasa.gov/portal/groups/breast-and-gynecologic-cancers-research-group **
+            -The highlights aren't showing up (there should be 6).
+            -Calendar - Past Events - these are missing.
+            -Documents - one of the documents - OC Team Project January 2013 Teleconference Minutes - should be private, but shows up when I'm not logged in.
+        -GI - https://edrn-new.jpl.nasa.gov/portal/groups/g-i-and-other-associated-cancers-research-group **
+            -The highlights aren't showing up (there should be 7).
+            -Calendar - Past Events - these are missing.
+        -Lung - https://edrn-new.jpl.nasa.gov/portal/groups/lung-and-upper-aerodigestive-cancers-research-group **
+            -The highlights aren't showing up (there should be 10).
+            -Calendar - Past Events - these are missing.
+        -Prostate - https://edrn-new.jpl.nasa.gov/portal/groups/prostate-and-urologic-cancers-research-group **
+            -The highlights aren't showing up (there should be 7).
+            -Calendar - Past Events - these are missing.
+        -Steering Committee - https://edrn-new.jpl.nasa.gov/portal/groups/steering-committee **
+            - Calendar - Past Events - these are missing.
+
+         
+    -Funding Opportunities Portlet:
+        - Assistance Mechanisms for your Biomarker Research -*
+            - Request for biomarkers link broken. Here's the working link from NCI Portal - https://edrn.nci.nih.gov/colops/request-for-biomarkers.pdf
+
+    Data Tab
+        - The graph isn't showing Lung datasets.
+
+    *I understand we can update the content after the release.
+    **I know this is also content, but I think it's too much to fix after release.
+
+
+    New issues or updates for next version:
+    - For biomarkers that are not public. Change contact from heather Kincaid to IC Portal Team - ic-portal@jpl.nasa.gov
+
+    - When clicking contact on footer - https://edrn-new.jpl.nasa.gov/portal/biomarkers/muc1 There's no way to get back from this form. Even if you complete form.
+
+    -Groups and Committees Portlet:
+        Committees:
+        We should revisit what we are showing under committees. Most have only a members list. Many are duplicates of what's on sites portlet and the sites portlet has more info. Also, many don't meet anymore. We should ask Christos if we can delete many of these. Maybe we only need to keep Steering Committee? 
+
 
 
 .. References:
