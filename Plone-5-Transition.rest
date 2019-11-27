@@ -308,7 +308,7 @@ Science Data
 +--------------------------------------------------------------------+-----+-----+
 | Misspelled ingest data researchSupprot                             |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Graph bars too wide and require horizontal scrolling 😱            |     |     |
+| Graph bars too wide and require horizontal scrolling 😱            |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 
 
@@ -472,9 +472,9 @@ Miscellaneous
 +--------------------------------------------------------------------+-----+-----+
 | Sorting on search results                                          |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Heather's search results‡                                          |     |     |
+| Heather's search results‡                                          |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Heather's feedback 2019-11-20                                      |     |     |
+| Heather's feedback 2019-11-20                                      |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 
 ‡doesn't return same results as portal at NCI. If I search for "Marks" I see only 2 of his protocols on P5 site. I see 5 on NCI site. If I search for a specific protocol id "447" - I get no results returned on P5. I see a protocol on NCI site. I also get discrepancies when searching "Heine".
