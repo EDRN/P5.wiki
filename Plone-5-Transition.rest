@@ -223,6 +223,7 @@ Biomarkers
 §Cannot reliably reproduce; reported to upstream developer. This is a window-dressing issue, though. The tabs may be gone but the hyperlinks still work; no information is lost. Reloading the page brings the tabs back—not the end of the world.
 
 ²The BMDB's MySQL database has a table called ``biomarkers`` with a column ``shortName`` which is blank for all 940 rows. Once this is populated and new RDF is generated from it, then short names should start appearing.
+
 †Note that the 234 URLs given by the Biomarker Database use an older genenames.org format (6 use the newer format), so this isn't a portal problem.
 
 
@@ -478,7 +479,7 @@ Miscellaneous
 +--------------------------------------------------------------------+-----+-----+
 | Heather's feedback 2019-11-20                                      |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Heather's additional search indexes 2019-11-27                     |     |     |
+| Heather's additional search indexes 2019-11-27                     |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 
 ‡doesn't return same results as portal at NCI. If I search for "Marks" I see only 2 of his protocols on P5 site. I see 5 on NCI site. If I search for a specific protocol id "447" - I get no results returned on P5. I see a protocol on NCI site. I also get discrepancies when searching "Heine".
