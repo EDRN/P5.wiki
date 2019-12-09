@@ -203,7 +203,7 @@ Biomarkers
 +--------------------------------------------------------------------+-----+-----+
 | Biomarker studies                                                  |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Biomarker publications                                             |  O  |     |
+| Biomarker publications                                             |     |     |
 +--------------------------------------------------------------------+-----+-----+
 | Biomarker resources                                                |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
@@ -218,6 +218,8 @@ Biomarkers
 | HGNC links on Resources tab of a biomarker aren't working          |  O† |     |
 +--------------------------------------------------------------------+-----+-----+
 | Gene,UniProt,GeneCards, etc. links on Resources intermediary pages |  O  |     |
++--------------------------------------------------------------------+-----+-----+
+| Hyperlink to Informatics Center email if you're not logged in      |     |     |
 +--------------------------------------------------------------------+-----+-----+
 
 §Cannot reliably reproduce; reported to upstream developer. This is a window-dressing issue, though. The tabs may be gone but the hyperlinks still work; no information is lost. Reloading the page brings the tabs back—not the end of the world.
@@ -313,6 +315,8 @@ Science Data
 +--------------------------------------------------------------------+-----+-----+
 | Graph bars too wide and require horizontal scrolling 😱            |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
+| Incredibly annoying graph (change wording, overlapping names) 😱   |     |     |
++--------------------------------------------------------------------+-----+-----+
 
 
 Publications
@@ -394,6 +398,8 @@ Sites
 | Staff ID display                                                   |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 | Peons on staff view                                                |  O  |     |
++--------------------------------------------------------------------+-----+-----+
+| BDLs have lost organ and project summary information               |     |     |
 +--------------------------------------------------------------------+-----+-----+
 
 
