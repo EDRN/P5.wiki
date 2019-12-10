@@ -203,7 +203,7 @@ Biomarkers
 +--------------------------------------------------------------------+-----+-----+
 | Biomarker studies                                                  |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Biomarker publications                                             |     |     |
+| Biomarker publications                                             |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 | Biomarker resources                                                |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
@@ -219,7 +219,7 @@ Biomarkers
 +--------------------------------------------------------------------+-----+-----+
 | Gene,UniProt,GeneCards, etc. links on Resources intermediary pages |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Hyperlink to Informatics Center email if you're not logged in      |     |     |
+| Hyperlink to Informatics Center email if you're not logged in      |  O¶ |     |
 +--------------------------------------------------------------------+-----+-----+
 
 §Cannot reliably reproduce; reported to upstream developer. This is a window-dressing issue, though. The tabs may be gone but the hyperlinks still work; no information is lost. Reloading the page brings the tabs back—not the end of the world.
@@ -228,6 +228,7 @@ Biomarkers
 
 †Note that the 234 URLs given by the Biomarker Database use an older genenames.org format (6 use the newer format), so this isn't a portal problem.
 
+¶Already there, just wasn't being underlined.
 
 Protocols
 ---------
@@ -315,7 +316,7 @@ Science Data
 +--------------------------------------------------------------------+-----+-----+
 | Graph bars too wide and require horizontal scrolling 😱            |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| Incredibly annoying graph (change wording, overlapping names) 😱   |     |     |
+| Incredibly annoying graph (change wording, overlapping names) 😱   |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 
 
@@ -399,7 +400,7 @@ Sites
 +--------------------------------------------------------------------+-----+-----+
 | Peons on staff view                                                |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
-| BDLs have lost organ and project summary information               |     |     |
+| BDLs have lost organ and project summary information               |  O  |     |
 +--------------------------------------------------------------------+-----+-----+
 
 
