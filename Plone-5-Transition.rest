@@ -1,9 +1,9 @@
 This document tracks the status of the Plone 5 transition for the EDRN_ Public Portal.
 
-In the tables below, a check mark indicates completion.  The columns are as follows:
+In the tables below, the columns are as follows:
 
-• Dev: indicates the developers (SK, DL) believe the feature is complete.
-• QAc: indicates the quality assurance check (HK, MC, others) confirms the feature is complete.
+• Dev: a mark here indicates the developers (SK, DL) believe the feature is complete.
+• QAc: *no mark here* indicates the quality assurance check (HK, MC, others) confirms the feature is complete.
 
 The latest portal software is available at:
 
