@@ -28,6 +28,8 @@ In rare cases, though, even logging in will be impossible until the Plone upgrad
 
 Replace USERNAME and PASSWORD with the credentials for someone with a Manager-level account (a member of the Super User group, for example). The Plone upgrade should proceed normally at this point.
 
+🕰 Certain Plone upgrades can take a **long** time. You may get the web server reporting a proxy timeout before it completes. You can always check the server logs to see how it's going and if it's done.
+
 
 ## Upgrading Add-ons
 
