@@ -11,9 +11,22 @@ Because the EDRN-custom software are just Plone add-ons, we use the same upgrade
 
 The process to upgrade an EDRN site generally takes three steps:
 
-1.  Upgrade add-ons
-2.  Ingest RDF
-3.  Remove the development warning banner
+1.  Upgrade Plone.
+2.  Upgrade add-ons
+3.  Ingest RDF
+
+
+## Upgrade Plone.
+
+Note that not every upgrade to the EDRN Portal includes an upgrade to Plone. For those cases when it does (such as 5.0.3), Plone must be upgraded first before the add-ons are. To do so, you generally just need to visit https://edrn.nci.nih.gov/ and log in with an account with "Manager" privileges; visit the Site Setup control panel, and follow the upgrade prompts.
+
+However, sometimes the Plone upgrade produces pages that aren't usable, including the Site Setup control panel. In that case, you may need to visit the Zope Management Interface at https://edrn.nci.nih.gov/manage_main and follow the prompts at the top of the page.
+
+In rare cases, though, even logging in will be impossible until the Plone upgrade is complete. When this happens, you can still upgrade Plone by using a `curl` command similar to the following:
+
+    curl -v 'https://edrn.nci.nih.gov/@@plone-upgrade' --user 'USERNAME:PASSWORD' -H 'Content-Type: application/x-www-form-urlencoded' --data 'form.submitted%3Aboolean=True&submit=Upgrade'
+
+Replace USERNAME and PASSWORD with the credentials for someone with a Manager-level account (a member of the Super User group, for example). The Plone upgrade should proceed normally at this point.
 
 
 ## Upgrading Add-ons
@@ -50,15 +63,5 @@ Then trigger the ingest by visiting the root of the site and appending `/@@inges
 
 🕰 Note: this process takes a long time—well over an hour—and your browser will show a timeout before you see any results. Don't fret, though. Just check the server's logs to see if it's going OK.
 
-
-## The Development Warning Banner
-
-We run many copies of the EDRN portal, such as on developers' systems, in the JPL test environment, `tumor.jpl.nasa.gov`, in the JPL demonstration environment from `edrn-docker.jpl.nasa.gov`, and in three separate instances at NCI (dev, stage, and production). So it makes sense that we need to show a warning banner to passers-by that they may not be viewing the official, production portal. That banner appears by default.
-
-So on production, though, it needs to be disabled:
-
-1.  Log in as a user with Manager privileges to the EDRN site (such as one in the "Super User" group or the Zope "Manager" user).
-2.  Visit the root of the site and add `@@manage-viewlest`.
-3.  For the viewlet `edrn.devwarning`, click "Hide".
 
 
