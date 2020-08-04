@@ -24,7 +24,7 @@ However, sometimes the Plone upgrade produces pages that aren't usable, includin
 
 In rare cases, though, even logging in will be impossible until the Plone upgrade is complete. When this happens, you can still upgrade Plone by using a `curl` command similar to the following:
 
-    curl -v 'https://edrn.nci.nih.gov/@@plone-upgrade' --user 'USERNAME:PASSWORD' -H 'Content-Type: application/x-www-form-urlencoded' --data 'form.submitted%3Aboolean=True&submit=Upgrade'
+    curl -v --user 'USERNAME:PASSWORD' -H 'Content-Type: application/x-www-form-urlencoded' --data 'form.submitted%3Aboolean=True&submit=Upgrade' 'https://edrn.nci.nih.gov/@@plone-upgrade' 
 
 Replace USERNAME and PASSWORD with the credentials for someone with a Manager-level account (a member of the Super User group, for example). The Plone upgrade should proceed normally at this point.
 
