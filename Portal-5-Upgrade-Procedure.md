@@ -44,8 +44,8 @@ In general, you may see upgrades for several EDRN add-ons dependencies, such as 
 
 1.  `edrn.theme`
 2.  `edrnsite.portlets`
-3.  `edrnsite.policy`
-4.  `eke.knowledge` ⚠️ This one may take a *long* time as it usually—but not always—reindexes the entire content database.
+3.  `eke.knowledge` ⚠️ This one may take a *long* time as it usually—but not always—reindexes the entire content database.
+4.  `edrnsite.policy` ⚠️ Ditto.
 
 Note that if your browser shows a  timeout waiting for an add-on upgrade to complete, it doesn't mean the process has failed. It just takes a long time. Check the server's log file to see if it's going well.
 
