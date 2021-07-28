@@ -5,16 +5,54 @@ A brief roadmap to the future of the Early Detection Research Network (EDRN) por
 
 [Plone](https://plone.org/) is incredibly secure which is fantastic but it's also incredibly challenging to use. Major hurdles exist today for the EDRN portal:
 
--   **Integration of data-rich statistical graphics**.
-    -   There are plenty of off-the-shell visualization and interactivity libraries, notably [Plotly Dash](https://dash-gallery.plotly.host/Portal/). These can be dropped into numerous content management systems _but not Plone_. Plone has [its own, different, incompatible way](https://docs.plone.org/adapt-and-extend/theming/resourceregistry.html) of handling JavaScript and CSS add-ons.
+-   **The integration of data-rich statistical graphics**.
+    -   There are plenty of off-the-shell visualization and interactivity libraries, notably [D3](https://d3js.org/) and [Plotly Dash](https://dash-gallery.plotly.host/Portal/). These can be dropped into numerous content management systems _but not Plone_. Plone has [its own, different, incompatible way](https://docs.plone.org/adapt-and-extend/theming/resourceregistry.html) of handling JavaScript and CSS add-ons.
     -   We have abused iframes and pre-generated images to get the graphics we want so far, but this isn't an agile approach.
--   **Migration to Python 3**. Python 2 reached [end-of-life over a year ago](https://pythonclock.org), and the [vulnerability scans](https://www.paloaltonetworks.com/prisma/cloud) are finding more and more problems.
-    -   We are at the point that to continue to make portal releases we can no longer upgrade dependent packages and must surgically excise shared objects and libraries to satisfy the scans.
-    -   If the scan were to find a problem in _Python 2 itself_, we would have no way to proceed. This is a real possibility: security updates to Python 2 are no longer being published.
-    -   Plone finally supports Python 3, but Plone uses [a "no-SQL" hierarchical database](https://zodb.org/en/latest/) that contains _serialized Python objects_, and the objects are completely incompatible between Python 2 and Python 3. The EDRN portal contains thousands of Python 2 objects.
+        -   Plone especially handles iframes poorly because they come as concurrent HTTP requests, which slows down the entire page load.
+-   **The migration to Python 3**. Python 2 reached [end-of-life over a year ago](https://pythonclock.org), and the [vulnerability scans](https://www.paloaltonetworks.com/prisma/cloud) are finding more and more problems.
+    -   We are at the point now, that to continue to make portal releases, we can no longer upgrade dependent packages and must _surgically excise_ shared objects, libraries, and individual Python source files to satisfy the scans.
+    -   If the scan were to find a problem in _Python 2 itself_, we would have **no way to proceed**. This is a real possibility: security updates to Python 2 are no longer being published. If a vulnerability is discovered, it's game over.
+    -   Plone _finally_ supports Python 3, but Plone uses [a "no-SQL" hierarchical database](https://zodb.org/en/latest/) that contains _serialized Python objects_, and the objects are completely incompatible between Python versions. The EDRN portal contains thousands of Python 2 objects.
         -   In _some rare cases_ it's possible to automate the migration from Python 2 to 3, but that assuredly doesn't apply to us.  Why? Because the current Python 2 database contains dozens, perhaps hundreds of objects whose code no longer exists thanks to numerous upgrades over time, and this prevents migrations from proceeding.
+
+
+## 🏁 Goals
+
+
+Given the hurdles described above, we can at least enumerate some goals in a migration from Plone and the reasoning to do so as follows:
+
+-   **Open development to more people**. Plone and Zope have such steep learning curves that it comes down to essentially one person on the Inforamtics Center team who is able to make progress.
+-   **Embrace future-looking technologies**, including data graphics, advanced faceted and other modes of search, and interactivity, which are difficult if not impossible with Plone.
+-   **Use open standards such as relational databases** instead of implementation-specific serialized object stores to help ensure future portability.
+-   **Remain on an upgrade path** that avoids the use of end-of-life products and technologies.
 
 
 ## 🐦 Migration
 
-Given the hurdles described above, we can at least enumerate some goals in a migration from Plone and reasoning to do so:
+Migrating away from Plone requires three phases with movement between each phase as obstacles are identified and uncertainties are narrowed. These phases are:
+
+1.  **Technology identification**. Although developing a web-solution from scratch is attractive, leveraging the power, features, and security of an existing content management system or web application framework is a vital time-saver. So far we have opted to explore [Wagtail](https://wagtail.io/) for its track record with JPL-hosted solutions. It itself is based on the extremely popular [Django](https://www.djangoproject.com/) web framework. As these are Python-based technologies, there is optimism to re-use existing code from the EDRN portal, especially the RDF parsing and ingestion frameworks.
+2.  **Prototyping**. As part of the risk reduction approach, we plan on creating a prototype cancer data portal that meets the essential "go/no-go" decision points (see below). If for any reason the prototype fails to meet the criteria or demonstrates a non-functional requirement (such as difficulty of use similar to that of Plone) we'll return to step 1 and identify other technologies.
+3.  **Full migration**. Once the prototype satisfies and demonstrates the requirements, we will proceed with a full migration. The intent is not to add any new features at this time, but change the technology stack.
+
+
+### 🚀 Go/No-go Features
+
+The following is a brief checklist of the core features we must have in order to proceed. As part of the risk reduction approach, if a solution can't satisfy all of these options, we must find another path. The core features are:
+
+-   LDAP authentication and authorization.
+-   Protection of pages based on roles and privileges accorded to login.
+-   RDF ingest of data for page population.
+-   Import of existing Plone "static" pages, files, and images.
+-   Statistical charts and data graphics.
+-   Ability to perform interactive editing of page content.
+-   Tech stack that is 100% beyond "end of life" status.
+-   Maintainability by content editors.
+
+
+## 🗺 Workplan
+
+TBD.
+
+
+
