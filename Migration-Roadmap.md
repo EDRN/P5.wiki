@@ -42,12 +42,16 @@ The following is a brief checklist of the core features we must have in order to
 
 -   LDAP authentication and authorization.
 -   Protection of pages based on roles and privileges accorded to login.
+    -   Group- and role-based access to certain portal sections.
+    -   Mixed public- and private- access to biomarker pages (this is critical; biomarkers are are public but certain details are private to certain groups).
 -   RDF ingest of data for page population.
 -   Import of existing Plone "static" pages, files, and images.
 -   Statistical charts and data graphics.
 -   Ability to perform interactive editing of page content.
 -   Tech stack that is 100% beyond "end of life" status.
 -   Maintainability by content editors.
+
+
 
 
 ## 🗺 Workplan
