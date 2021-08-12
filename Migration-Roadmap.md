@@ -50,13 +50,38 @@ The following is a brief checklist of the core features we must have in order to
 -   Ability to perform interactive editing of page content.
 -   Tech stack that is 100% beyond "end of life" status.
 -   Maintainability by content editors.
+-   Implementation of look-and-feel: NCI branding, Section 508, and 21st Century IDEA.
+
+We are conducting a series of _experiments_ to determine if our newly chosen platform can satisfy each of the go/no-go features listed above. We record the results of each experiment in the following section. If all of the experiments are successful, we will then begin the migration as described in the next section.
 
 
+### 👩‍🔬 Experiments
+
+TBD.
 
 
 ## 🗺 Workplan
 
-TBD.
+Time and again the proven approach for the development of large-scale software projects is to first create a skeletal architecture that can support the basic core function of the discipline area and then build on that structure with bolt-on features that satisfy each requirement. This reduces risk further by enabling the architecture to be re-shaped early-on before too many bolt-ons make that impossible. Another lesson learned is that the in-development morphology of the project should match the deployment shape as closely as it can. This mitigates the need for numerous and painful r
+
+Thus, the workplan for the portal migration is roughly linear and as follows:
+
+
+1.  Creation of environmental context (automatic continuous integration/deployment of demonstration platform).
+2.  Containerization of basic requirements (with identical morphology for development, demonstration, acceptance testing, and operations).
+3.  Construction of initial architecture (and implementation within the container and context described in the immediately preceding steps) that includes a basic home page and look-and-feel.
+4.  Log-in for users.
+5.  RDF ingest for a basic knowledge object.
+6.  Implementation and the knowledge environment.
+7.  Import of the existing static pages.
+8.  Import of binary large objects (PDFs and the like).
+
+While look-and-feel may seem like an unimportant need to fulfill early in the workplan, the sad truth of human psyche is that we judge books by their covers; as a result, having a portal that looks like it would work in production early on is vital for acceptance by stakeholders.
+
+Astute readers may notice there are no formal demonstrations in the workplan; this is because demonstrations are continuous and available throughout. Our continuous integration and continuous delivery system (Jenkins) will ensure that at least nightly—if not more frequently—deployed platforms are available for feedback.
+
+
+
 
 
 
