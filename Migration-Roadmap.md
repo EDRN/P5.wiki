@@ -57,7 +57,41 @@ We are conducting a series of _experiments_ to determine if our newly chosen pla
 
 ### 👩‍🔬 Experiments
 
-TBD.
+The experiments are a risk-reduction exercise that have a manifold purpose:
+
+1.  Each experiment assists with the learning process of the chosen migration platform by challenging the developers with an immersive and measurable problem-space that hones the skills with the platform.
+2.  Each experiment exhibits a solution of one aspect of the portal implementation and reduces risk by proving that an aspect—whether in the core architecture or in visible end-user feature—is feasible in the chosen technology platform.
+
+The experiments are as follows:
+
+
+#### Experiment 1: Database Population through RDF
+
+_Hypothesis._ We are able to read existing RDF data and use it to populate the Wagtail backend database.
+
+_Process._ Open and RDF data source as usual via `rdflib` (reusing the P5 portal RDF parser which is not-specific to Plone). Using the Django ORM, create matching database objects. Start with a simple RDF source such as `body-system`. Advance to complex RDF source such as `publication`.
+
+
+#### Experiment 2: Database Population through Flat Files
+
+_Hypothesis._ We are able to populate the Wagtail backend database with flat files exported from P5.
+
+_Process._ Export the static file/folder structure (retrofitting the P4 export/setup) for P5. Write a program to crawl the files and, using the Django ORM, create matching database objects. Start with simple HTML pages and folders. Progress to Image and File objects.
+
+
+#### Experiment 3: Permissions
+
+_Hypothesis._ We are able to use EDRN Directory Service (LDAP) users in Wagtail.
+
+_Process._ Connect Wagtail user/group permission systems to `python-ldap`. Connect `python-ldap` to `ldaps://edrn-ds.jpl.nasa.gov`. Start with assigning private HTML pages to specific groups and test if they're protected against the public and users not in those groups. Progress to mixed-content pages that vary what's shown based on permissions afforded to who's logged in.
+
+
+#### Experiment 4: Theme
+
+_Hypothesis._ We are able to display NCI branding.
+
+_Process._ TBD.
+
 
 
 ## 🗺 Workplan
