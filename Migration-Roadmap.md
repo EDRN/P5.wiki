@@ -93,6 +93,19 @@ _Hypothesis._ We are able to display NCI branding.
 _Process._ TBD.
 
 
+#### Experiment 5: Charts
+
+_Hypothesis._ We can incorporate rich data graphics and statistical charts into Wagtail.
+
+_Process._ TBD.
+
+
+#### Experiment 6: End-to-End Deployment
+
+_Hypothesis._ We can deploy a basic-but-complete "hello EDRN" portal in Wagtail from developers' desktops through to the continuous integration/continuous deployment to the dev platform.
+
+_Process._ Create the complete filesystem layout of the EDRN Wagtail portal along with database deployment and container composition. Populate the database with the EDRN home page—including images if possible but omitting them at first. Instantiate the portal in such an environment to support development activities. Configure Jenkins for deployment on the dev platform to receive pings or notifications from GitHub. Jenkins shall run unit, functional, and integration tests and—if all are successful—deploy a dev portal at https://edrn-dev.jpl.nasa.gov/portal/renaissance/.
+
 
 ## 🗺 Workplan
 
