@@ -97,7 +97,7 @@ _Process._ TBD.
 
 _Hypothesis._ We can incorporate rich data graphics and statistical charts into Wagtail.
 
-_Process._ TBD.
+_Process._ Integrate `django-plotly-dash` into a Wagtail instance. Create a Wagtail view that contains some data to plot. Create a Django page template that retrieves data from the view. Present the statistical graphics to a public, non-authenticated user. Include some basic interactivity, such as zooming on a graph.
 
 
 #### Experiment 6: End-to-End Deployment
