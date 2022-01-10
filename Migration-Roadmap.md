@@ -14,6 +14,12 @@ A brief roadmap to the future of the Early Detection Research Network (EDRN) por
     -   If the scan were to find a problem in _Python 2 itself_, we would have **no way to proceed**. This is a real possibility: security updates to Python 2 are no longer being published. If a vulnerability is discovered, it's game over.
     -   Plone _finally_ supports Python 3, but Plone uses [a "no-SQL" hierarchical database](https://zodb.org/en/latest/) that contains _serialized Python objects_, and the objects are completely incompatible between Python versions. The EDRN portal contains thousands of Python 2 objects.
         -   In _some rare cases_ it's possible to automate the migration from Python 2 to 3, but that assuredly doesn't apply to us.  Why? Because the current Python 2 database contains dozens, perhaps hundreds of objects whose code no longer exists thanks to numerous upgrades over time, and this prevents migrations from proceeding.
+-   **Major sites no longer use Plone**. The following are big, public-facing websites that once used Plone but have faced the same challenges that we do and have since migrated to other platforms:
+    -   `science.nasa.gov`
+    -   `cia.gov`
+    -   `oxfam.org`
+    -   `amnesty.org`
+    -   `developer.ebay.com`
 
 
 ## 🏁 Goals
@@ -126,6 +132,11 @@ Thus, the workplan for the portal migration is roughly linear and as follows:
 While look-and-feel may seem like an unimportant need to fulfill early in the workplan, the sad truth of human psyche is that we judge books by their covers; as a result, having a portal that looks like it would work in production early on is vital for acceptance by stakeholders.
 
 Astute readers may notice there are no formal demonstrations in the workplan; this is because demonstrations are continuous and available throughout. Our continuous integration and continuous delivery system (Jenkins) will ensure that at least nightly—if not more frequently—deployed platforms are available for feedback.
+
+
+### 🗓 Schedule
+
+A [schedule of milestones](https://github.com/orgs/EDRN/projects/11/views/1) for each important feature of the migration is now available.
 
 
 
